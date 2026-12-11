@@ -1,15 +1,15 @@
 import React , {useState} from "react";
-function Products(){
-    return(
-        <div className="product-container">
-          <div className="products">
+// function Products(){
+//     return(
+//         <div className="product-container">
+//           <div className="products">
             
-            <div className="card">
-                <img src="src/assets/hp-cc-registerbeats.png" alt="product image" />
+//             <div className="card">
+//                 <img src="src/assets/hp-cc-registerbeats.png" alt="product image" />
                 
-                <div className="title">the title</div>
-                <div className="discription">this is the short discription about product Lorem ipsum dolor sit amet</div>
-            <div className="wrapper"> 
+//                 <div className="title">the title</div>
+//                 <div className="discription">this is the short discription about product Lorem ipsum dolor sit amet</div>
+//             <div className="wrapper"> 
                  <div className="price-tag">price</div>
                 <div className="price-value">2.5$</div>
                 <div className="save-tag">save</div>
