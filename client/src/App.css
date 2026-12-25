@@ -884,7 +884,7 @@ margin-top: 0%;
   width: 100%;
   height: 48px;
   border: 0;
-  border-radius: 999px;
+  /* border-radius: 999px;
   color: #fff;
   background: linear-gradient(135deg, var(--violet), var(--coral));
   box-shadow: 0 6px 16px rgba(109, 74, 255, 0.35);
@@ -910,7 +910,7 @@ margin-top: 0%;
 .auth-form button[type="submit"]:active {
   transform: scale(0.94, 1.08);
   transition-duration: 0.1s;
-}
+} */
 
 .auth-form a {
   color: var(--violet);
