@@ -884,16 +884,17 @@ margin-top: 0%;
   width: 100%;
   height: 48px;
   border: 0;
-  /* border-radius: 999px;
+  border-radius: 999px;
   color: #fff;
   background: linear-gradient(135deg, var(--violet), var(--coral));
   box-shadow: 0 6px 16px rgba(109, 74, 255, 0.35);
- 
+  
+/*  
   font: inherit;
   font-weight: 600;
   font-size: 15px;
   letter-spacing: 0.03em;
-  text-transform: capitalize;
+  text-transform: capitalize; */
   cursor: pointer;
   transform-origin: 50% 100%;
   transition: transform 0.45s cubic-bezier(0.34, 1.9, 0.5, 1),
@@ -910,7 +911,7 @@ margin-top: 0%;
 .auth-form button[type="submit"]:active {
   transform: scale(0.94, 1.08);
   transition-duration: 0.1s;
-} */
+}
 
 .auth-form a {
   color: var(--violet);
