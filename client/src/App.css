@@ -29,14 +29,14 @@
   /* display: flex; */
   align-items: center;
   display: grid;
-/* grid-template-columns: 1fr auto 1fr;
+grid-template-columns: 1fr auto 1fr;
   gap: 12px;
   border-radius: 22px;
   background: var(--glass);
   -webkit-backdrop-filter: blur(14px) saturate(160%);
   backdrop-filter: blur(14px) saturate(160%);
   border: 1px solid var(--glass-edge);
-  box-shadow: 0 10px 30px rgba(40, 24, 110, 0.14), 0 2px 6px rgba(40, 24, 110, 0.08); */
+  box-shadow: 0 10px 30px rgba(40, 24, 110, 0.14), 0 2px 6px rgba(40, 24, 110, 0.08);
 }
 .header-actions {
   justify-self: end;
@@ -46,14 +46,14 @@
 /* ---------- Logo ---------- */
 .logo {
   display: inline-flex;
-  align-items: baseline;
+  /* align-items: baseline;
   gap: 0.04em;
   font-family: "Unbounded", "Trebuchet MS", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(17px, 4.6vw, 26px);
   letter-spacing: 0.06em;
   line-height: 1;
-  color: var(--ink);
+  color: var(--ink); */
   text-decoration: none;
   flex-shrink: 0;
 }
