@@ -356,7 +356,7 @@ grid-template-columns: 1fr auto 1fr;
   cursor: pointer;
 }
 
-/* .button {
+.button {
 	pointer-events: auto;
 	cursor: pointer;
 	background: #e7e7e7;
@@ -385,7 +385,7 @@ grid-template-columns: 1fr auto 1fr;
 	border-radius: 3rem;
 	overflow: hidden;
 	color: #fff;
-} */
+}
 
 .button--pan span {
 	position: relative;
@@ -466,7 +466,7 @@ grid-template-columns: 1fr auto 1fr;
 }
 
 /* light sweep that travels across the card on hover */
-.card::before {
+/* .card::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -479,7 +479,7 @@ grid-template-columns: 1fr auto 1fr;
     transparent 65%
   );
   transform: translateX(-120%);
-}
+} */
 
 /* soft accent glow that fades in underneath */
 .card::after {
